@@ -4,3 +4,6 @@
 [submodule "cvxf-schema"]
 	path = cvxf-schema
 	url = git@gitlab.com:cvxf/cvxf-schema.git
+[submodule "cvxf-tool"]
+	path = cvxf-tool
+	url = git@gitlab.com:cvxf/cvxf-tool.git
