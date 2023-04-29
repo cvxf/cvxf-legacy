@@ -1,0 +1,6 @@
+[submodule "cvxf-site"]
+	path = cvxf-site
+	url = git@gitlab.com:cvxf/cvxf-site.git
+[submodule "cvxf-schema"]
+	path = cvxf-schema
+	url = git@gitlab.com:cvxf/cvxf-schema.git
